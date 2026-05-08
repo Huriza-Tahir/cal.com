@@ -34,7 +34,7 @@ export const WEBAPP_URL_FOR_OAUTH = IS_PRODUCTION || IS_DEV ? WEBAPP_URL : "http
 
 /** @deprecated use `WEBAPP_URL` */
 export const BASE_URL = WEBAPP_URL;
-export const WEBSITE_URL = ensureProtocol(process.env.NEXT_PUBLIC_WEBSITE_URL) || "https://meettly.com";
+export const WEBSITE_URL = ensureProtocol(process.env.NEXT_PUBLIC_WEBSITE_URL) || "https://meettly.inventomo.com";
 export const APP_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Meettly";
 export const SUPPORT_MAIL_ADDRESS = process.env.NEXT_PUBLIC_SUPPORT_MAIL_ADDRESS || "help@meettly.com";
 export const COMPANY_NAME = process.env.NEXT_PUBLIC_COMPANY_NAME || "Inventomo";
@@ -108,11 +108,11 @@ export const APPLE_TOUCH_ICON = "/apple-touch-icon.png";
 export const MSTILE_ICON = "/mstile-150x150.png";
 export const ANDROID_CHROME_ICON_192 = "/android-chrome-192x192.png";
 export const ANDROID_CHROME_ICON_256 = "/android-chrome-256x256.png";
-export const ROADMAP = "https://meettly.com/roadmap";
-export const DESKTOP_APP_LINK = "https://meettly.com/download";
-export const JOIN_COMMUNITY = "https://meettly.com/support";
-export const POWERED_BY_URL = "https://meettly.com/booking";
-export const DOCS_URL = "https://meettly.com/docs";
+export const ROADMAP = "https://meettly.inventomo.com/roadmap";
+export const DESKTOP_APP_LINK = "https://meettly.inventomo.com/download";
+export const JOIN_COMMUNITY = "https://meettly.inventomo.com/support";
+export const POWERED_BY_URL = "https://meettly.inventomo.com/booking";
+export const DOCS_URL = "https://meettly.inventomo.com/docs";
 export const DEVELOPER_DOCS = "https://developer.meettly.com";
 export const SEO_IMG_DEFAULT = `${CAL_URL}/og-image.png`;
 // The Dynamic OG Image is passed through Next's Image API to further optimize it.
@@ -188,8 +188,8 @@ export const ORG_MINIMUM_PUBLISHED_TEAMS_SELF_SERVE_HELPER_DIALOGUE = 1;
 
 export const CALCOM_PRIVATE_API_ROUTE = process.env.CALCOM_PRIVATE_API_ROUTE || "https://api.meettly.com";
 export const WEBSITE_PRIVACY_POLICY_URL =
-  process.env.NEXT_PUBLIC_WEBSITE_PRIVACY_POLICY_URL || "https://meettly.com/privacy";
-export const WEBSITE_TERMS_URL = process.env.NEXT_PUBLIC_WEBSITE_TERMS_URL || "https://meettly.com/terms";
+  process.env.NEXT_PUBLIC_WEBSITE_PRIVACY_POLICY_URL || "https://meettly.inventomo.com/privacy";
+export const WEBSITE_TERMS_URL = process.env.NEXT_PUBLIC_WEBSITE_TERMS_URL || "https://meettly.inventomo.com/terms";
 export const LINGO_DOT_DEV_API_KEY = process.env.LINGO_DOT_DEV_API_KEY;
 
 /**

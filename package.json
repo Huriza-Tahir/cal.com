@@ -63,7 +63,7 @@
     "pre-commit": "lint-staged",
     "predev": "echo 'Checking env files'",
     "prisma": "yarn workspace @calcom/prisma prisma",
-    "start": "turbo run start --filter=\"@calcom/web\"",
+    "start": "yarn workspace @calcom/web start",
     "tdd": "vitest watch",
     "e2e": "NEXT_PUBLIC_IS_E2E=1 yarn playwright test --project=@calcom/web",
     "e2e:app-store": "NEXT_PUBLIC_IS_E2E=1 QUICK=true yarn playwright test --project=@calcom/app-store",
@@ -82,7 +82,8 @@
     "changesets-add": "yarn changeset add",
     "changesets-version": "yarn changeset version",
     "changesets-release": "NODE_OPTIONS='--max_old_space_size=12288' turbo run build-npm --filter=@calcom/atoms && yarn changeset publish",
-    "lint-staged": "lint-staged"
+    "lint-staged": "lint-staged",
+    "build:hostinger": "yarn install && yarn workspace @calcom/web build"
   },
   "devDependencies": {
     "@biomejs/biome": "2.3.10",
@@ -169,8 +170,7 @@
     }
   },
   "engines": {
-    "npm": ">=7.0.0",
-    "yarn": ">=4.12.0"
+    "npm": ">=7.0.0"
   },
   "prisma": {
     "schema": "packages/prisma/schema.prisma",
